@@ -1,0 +1,17 @@
+
+<% content_for :title, "New Crud Table" %>
+
+<div class="container mt-4">
+  <h1 class="mb-4">New Crud Table</h1>
+
+  <div class="card shadow">
+    <div class="card-body">
+      <%= render "form", crud_table: @crud_table %>
+    </div>
+  </div>
+
+  <div class="mt-3">
+    <%= link_to "Back to Crud Tables", crud_tables_path, class: "btn btn-secondary" %>
+  </div>
+</div>
+

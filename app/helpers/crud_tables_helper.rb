@@ -1,0 +1,2 @@
+module CrudTablesHelper
+end

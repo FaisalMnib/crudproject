@@ -1,0 +1,2 @@
+class CrudTable < ApplicationRecord
+end
